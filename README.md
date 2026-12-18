@@ -5,7 +5,7 @@
 I build fast, privacy-first web products and practical AI developer tools from Hanoi, Vietnam, and contribute bug fixes and security hardening to TypeScript, auth, and AI/MCP open-source projects.
 
 [![KitLocal](https://img.shields.io/badge/Flagship-kitlocal.dev-2548e0?style=flat-square)](https://kitlocal.dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-duc99nd.github.io-176B73?style=flat-square)](https://duc99nd.github.io/)
+[![SkillGuard](https://img.shields.io/badge/OSS%20Rust-skillguard-ea580c?style=flat-square&logo=rust)](https://github.com/duc99nd/skillguard)
 [![Open Catalog](https://img.shields.io/badge/PRs%20Welcome-kitlocal--explore--data-16a34a?style=flat-square&logo=github)](https://github.com/duc99nd/kitlocal-explore-data)
 [![OSS PRs](https://img.shields.io/badge/OSS-Pull%20Requests-0f766e?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aduc99nd+-user%3Aduc99nd)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-db2777?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/duc99nd)
@@ -34,10 +34,10 @@ I build fast, privacy-first web products and practical AI developer tools from H
 
 ---
 
-## 🌍 Open Community Resources (PRs Welcome!)
+## 🌍 Open-Source Projects & Community Resources (PRs Welcome!)
 
-Long-term, I'm building open, verifiable developer catalogs where anyone can open a Pull Request to share high-signal tools and workflows with the community:
-
+- **[`duc99nd/skillguard`](https://github.com/duc99nd/skillguard)** *(Rust · MIT)* — Fast, offline static security scanner for AI Agent Skills (`SKILL.md`, `AGENTS.md`, `CLAUDE.md`) and MCP server configs (`mcp.json`).
+  - 28 built-in rules (`SG-001` – `SG-028`) covering invisible Unicode smuggling, prompt injection, credential exfiltration, unsafe remote execution, and MCP misconfigurations — with automatic secret redaction, SARIF 2.1.0 output, and a ready-to-use GitHub Action.
 - **[`duc99nd/kitlocal-explore-data`](https://github.com/duc99nd/kitlocal-explore-data)** — The open, daily-synced dataset behind [kitlocal.dev/explore](https://kitlocal.dev/explore).
   - Have a great **MCP server**, **Agent Skill**, **prompt**, **coding workflow**, or **AI library**? Open a PR to add a YAML entry or skill source — merged PRs are verified with SHA-256 checksums and published automatically to KitLocal Explore.
 
@@ -64,7 +64,7 @@ I love exploring practical AI engineering — building **reusable Agent Skills**
 | Area | Technologies |
 | --- | --- |
 | **Frontend & Browser Platform** | TypeScript · Next.js · React · Vue.js · Tailwind CSS · PWA · WebAssembly · WebGPU |
-| **Backend & APIs** | Node.js · NestJS · PHP · REST APIs · Queues · Async Processing |
+| **Backend & Systems** | Rust · Node.js · NestJS · PHP · REST APIs · Queues · Async Processing |
 | **Data & Caching** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
 | **Cloud & Production Ops** | AWS *(Solutions Architect – Associate)* · Cloudflare · Kubernetes (K8s) · Docker · Linux · Nginx · CI/CD |
 | **Security & Reliability** | Auth & 2FA Flows · Race-Condition Audits · CI/Workflow Hardening · Responsible Disclosure (GHSA) · Regression Testing |
