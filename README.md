@@ -1,12 +1,13 @@
 # Hi, I'm Duc (Trinh Van Duc) 👋
 
-**Full-Stack & AI Tools Engineer · Independent Builder · AWS Certified Solutions Architect**
+**Full-Stack, Security & AI Tools Engineer · Independent Builder · AWS Certified Solutions Architect**
 
-I build fast, privacy-first web products and practical AI developer tools from Hanoi, Vietnam — sharing clean engineering stacks, agentic workflows, and open community resources along the way.
+I build fast, privacy-first web products and practical AI developer tools from Hanoi, Vietnam, and contribute bug fixes and security hardening to TypeScript, auth, and AI/MCP open-source projects.
 
 [![KitLocal](https://img.shields.io/badge/Flagship-kitlocal.dev-2548e0?style=flat-square)](https://kitlocal.dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-duc99nd.github.io-176B73?style=flat-square)](https://duc99nd.github.io/)
 [![Open Catalog](https://img.shields.io/badge/PRs%20Welcome-kitlocal--explore--data-16a34a?style=flat-square&logo=github)](https://github.com/duc99nd/kitlocal-explore-data)
+[![OSS PRs](https://img.shields.io/badge/OSS-Pull%20Requests-0f766e?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aduc99nd+-user%3Aduc99nd)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-db2777?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/duc99nd)
 [![VietQR & Sponsor](https://img.shields.io/badge/Support-kitlocal.dev%2Fsponsor-1f41d8?style=flat-square)](https://kitlocal.dev/sponsor)
 
@@ -42,6 +43,20 @@ Long-term, I'm building open, verifiable developer catalogs where anyone can ope
 
 ---
 
+## 🔐 Open-Source & Security Contributions
+
+Alongside maintaining my own privacy-first products, I spend dedicated time auditing and fixing bugs in TypeScript, Next.js, authentication, and AI/MCP open-source projects — focusing on **auth/2FA state integrity**, **race conditions**, **CI/workflow hardening**, and **responsible vulnerability disclosure** (GHSA / `SECURITY.md`).
+
+- **Live external PR feed:** [All Pull Requests by `@duc99nd`](https://github.com/pulls?q=is%3Apr+author%3Aduc99nd+-user%3Aduc99nd)
+
+| Project | Contribution | Area | Status |
+| --- | --- | --- | --- |
+| [`better-auth/better-auth`](https://github.com/better-auth/better-auth/pull/13491) | Consume 2FA sign-in challenge before spending a single-use backup code ([`#13476`](https://github.com/better-auth/better-auth/issues/13476)) | 2FA / Auth State Integrity | Open (In review) |
+
+*(Security vulnerabilities are always reported privately through each project's `SECURITY.md` or GitHub Security Advisories and are only listed here after a fix is published.)*
+
+---
+
 ## 🤖 AI Engineering & Tech Stack
 
 I love exploring practical AI engineering — building **reusable Agent Skills**, **MCP integrations**, **on-device browser AI** (`Transformers.js`, WebGPU, WASM), and structured **AI-assisted SDLC** workflows with automated quality gates and human-in-the-loop verification.
@@ -52,13 +67,14 @@ I love exploring practical AI engineering — building **reusable Agent Skills**
 | **Backend & APIs** | Node.js · NestJS · PHP · REST APIs · Queues · Async Processing |
 | **Data & Caching** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
 | **Cloud & Production Ops** | AWS *(Solutions Architect – Associate)* · Cloudflare · Kubernetes (K8s) · Docker · Linux · Nginx · CI/CD |
+| **Security & Reliability** | Auth & 2FA Flows · Race-Condition Audits · CI/Workflow Hardening · Responsible Disclosure (GHSA) · Regression Testing |
 | **AI & Agentic Workflows** | Claude Code · Codex · Gemini CLI · Cursor · MCP · Agent Skills · Transformers.js |
 
 ---
 
 ## 💖 Sponsor & Support
 
-Everything on [**KitLocal**](https://kitlocal.dev) and [**LumoResume**](https://lumoresume.com) is free to use without paywalls or invasive ad trackers. Sponsorships and community support directly fund server infrastructure, domain/CDN costs, and ongoing work on open community resources like [`kitlocal-explore-data`](https://github.com/duc99nd/kitlocal-explore-data).
+Everything on [**KitLocal**](https://kitlocal.dev), [**LumoResume**](https://lumoresume.com), and [**CanChi**](https://canchi.vn) is free to use without paywalls or invasive ad trackers. Sponsorships directly fund server/CDN infrastructure, maintenance of open developer catalogs like [`kitlocal-explore-data`](https://github.com/duc99nd/kitlocal-explore-data), and weekly open-source security & bug-fix work.
 
 - **GitHub Sponsors (Global · 0% fees for individual sponsors):** [github.com/sponsors/duc99nd](https://github.com/sponsors/duc99nd)
 - **Sponsor KitLocal (GitHub Sponsors & instant Vietnam VietQR):** [kitlocal.dev/sponsor](https://kitlocal.dev/sponsor)
