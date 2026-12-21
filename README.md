@@ -4,7 +4,7 @@
 
 I'm a full-stack engineer and team lead based in Hanoi, Vietnam, with 6+ years of experience building and operating production web applications.
 
-I build e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, and manage cloud infrastructure on AWS. I also build independent products, contribute to open source and explore practical uses of AI in software development.
+I build e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, and manage cloud infrastructure on AWS. I also build independent products, contribute to open source and use [AI coding agents](#how-i-work-with-ai) throughout development.
 
 [![KitLocal](https://img.shields.io/badge/Flagship-kitlocal.dev-2548e0?style=flat-square)](https://kitlocal.dev)
 [![SkillGuard](https://img.shields.io/badge/OSS%20Rust-skillguard-ea580c?style=flat-square&logo=rust)](https://github.com/duc99nd/skillguard)
@@ -12,6 +12,30 @@ I build e-commerce and recruitment platforms with PHP/Laravel, React, Next.js an
 [![OSS PRs](https://img.shields.io/badge/OSS-Pull%20Requests-0f766e?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aduc99nd+-user%3Aduc99nd)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-db2777?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/duc99nd)
 [![VietQR & Sponsor](https://img.shields.io/badge/Support-kitlocal.dev%2Fsponsor-1f41d8?style=flat-square)](https://kitlocal.dev/sponsor)
+
+---
+
+## How I work with AI
+
+I use Cursor, Codex, Claude Code and ChatGPT from the first code review through the final commit.
+
+1. **Review and plan.** I ask agents to trace how the existing code works, identify affected modules and propose a plan with acceptance criteria and test cases.
+2. **Implement and test.** Once I approve the plan, agents make the changes, write unit and end-to-end tests, and run them automatically. They investigate failures, fix the code and rerun the checks.
+3. **Review and commit.** I review the diff and test results against the acceptance criteria before the agent commits the approved changes.
+
+I also build reusable Agent Skills, integrate MCP servers and run AI models in the browser with Transformers.js, WebGPU and WebAssembly.
+
+## Technical skills
+
+| Area | Technologies and practices |
+| --- | --- |
+| **AI-assisted development** | Cursor · Codex · Claude Code · ChatGPT · Gemini CLI · MCP · Agent Skills · Automated test execution |
+| **Backend** | PHP · Laravel 5.x–12.x · CodeIgniter · Node.js · NestJS · Rust · REST APIs · Queues · Webhooks |
+| **Frontend and mobile** | JavaScript · TypeScript · React · Next.js · Vue.js · Nuxt.js · Tailwind CSS · React Native · Expo |
+| **Data** | MySQL · PostgreSQL · Redis · MongoDB · SQLite · Database design · SQL optimization |
+| **Cloud and DevOps** | AWS (EC2, S3, SQS) · Docker · Kubernetes · Linux · Nginx · Apache · GitLab CI/CD · Cloudflare |
+| **Quality** | Unit testing · End-to-end testing · Playwright · Vitest · Code review · Production monitoring |
+| **Security** | Authentication and 2FA · Race condition analysis · CI hardening · Responsible disclosure |
 
 ---
 
@@ -33,6 +57,19 @@ I build e-commerce and recruitment platforms with PHP/Laravel, React, Next.js an
 | [**LumoResume**](https://lumoresume.com) | Free, local-first ATS resume builder with 520+ templates & samples across 40 industries — no sign-up, watermark-free PDF export. | Next.js · React · TypeScript · Tailwind CSS · Local-first PDF |
 | [**CanChi**](https://canchi.vn) | Vietnamese Lunar Calendar (`UTC+7`), Zodiac, compatibility, Tử Vi Đẩu Số, Tứ Trụ (Bát Tự), and I Ching with transparent traditional rules. | Modern Web · TypeScript · Deterministic Calendar Engine |
 | [**Nguon Viec Xanh**](https://nguonviecxanh.vn) | Free recruitment platform connecting factory & industrial-park workers across Northern Vietnam with verified employers — transparent pay, no CV required. | Node.js · NestJS · Next.js · TypeScript · PostgreSQL · Redis · Cloudflare |
+
+---
+
+## 🌱 Grow English
+
+I built two bilingual learning demos for Vietnamese speakers. Both run locally with sample content.
+
+| Source code | What to try | Stack |
+| --- | --- | --- |
+| [**Grow English Web**](https://github.com/duc99nd/grow-english-web) | Reveal a word’s Vietnamese translation, then search grammar topics by title or filter them by level. The web and API suites include 140 automated tests. | Next.js · NestJS · TypeScript · Prisma · PostgreSQL · Redis |
+| [**Grow English Mobile**](https://github.com/duc99nd/grow-english-mobile) | Explore lesson categories and sample progress charts in a mobile prototype. Switch between English and Vietnamese in Settings and reopen the app to see your saved preference. | React Native · Expo · TypeScript · i18next · AsyncStorage |
+
+[Read the architecture case study and roadmap](https://github.com/duc99nd/english-learning-case-study)
 
 ---
 
@@ -58,19 +95,6 @@ Alongside maintaining my own privacy-first products, I spend dedicated time audi
 *(Security vulnerabilities are always reported privately through each project's `SECURITY.md` or GitHub Security Advisories and are only listed here after a fix is published.)*
 
 ---
-
-## 🤖 AI Engineering & Tech Stack
-
-I love exploring practical AI engineering — building **reusable Agent Skills**, **MCP integrations**, **on-device browser AI** (`Transformers.js`, WebGPU, WASM), and structured **AI-assisted SDLC** workflows with automated quality gates and human-in-the-loop verification.
-
-| Area | Technologies |
-| --- | --- |
-| **Frontend & Browser Platform** | TypeScript · Next.js · React · Vue.js · Tailwind CSS · PWA · WebAssembly · WebGPU |
-| **Backend & Systems** | PHP · Laravel · Node.js · NestJS · Rust · REST APIs · Queues · Async Processing |
-| **Data & Caching** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
-| **Cloud & Production Ops** | AWS *(Solutions Architect – Associate)* · Cloudflare · Kubernetes (K8s) · Docker · Linux · Nginx · CI/CD |
-| **Security & Reliability** | Auth & 2FA Flows · Race-Condition Audits · CI/Workflow Hardening · Responsible Disclosure (GHSA) · Regression Testing |
-| **AI & Agentic Workflows** | Claude Code · Codex · Gemini CLI · Cursor · MCP · Agent Skills · Transformers.js |
 
 ---
 
