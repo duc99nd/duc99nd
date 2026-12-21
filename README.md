@@ -1,8 +1,10 @@
 # Hi, I'm Duc (Trinh Van Duc) 👋
 
-**Full-Stack, Security & AI Tools Engineer · Independent Builder · AWS Certified Solutions Architect**
+**Senior Full-Stack Engineer · PHP/Laravel · React/Next.js · TypeScript · AWS Certified Solutions Architect**
 
-I build fast, privacy-first web products and practical AI developer tools from Hanoi, Vietnam, and contribute bug fixes and security hardening to TypeScript, auth, and AI/MCP open-source projects.
+I'm a full-stack engineer and team lead based in Hanoi, Vietnam, with 6+ years of experience building and operating production web applications.
+
+I build e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, and manage cloud infrastructure on AWS. I also build independent products, contribute to open source and explore practical uses of AI in software development.
 
 [![KitLocal](https://img.shields.io/badge/Flagship-kitlocal.dev-2548e0?style=flat-square)](https://kitlocal.dev)
 [![SkillGuard](https://img.shields.io/badge/OSS%20Rust-skillguard-ea580c?style=flat-square&logo=rust)](https://github.com/duc99nd/skillguard)
@@ -64,7 +66,7 @@ I love exploring practical AI engineering — building **reusable Agent Skills**
 | Area | Technologies |
 | --- | --- |
 | **Frontend & Browser Platform** | TypeScript · Next.js · React · Vue.js · Tailwind CSS · PWA · WebAssembly · WebGPU |
-| **Backend & Systems** | Rust · Node.js · NestJS · PHP · REST APIs · Queues · Async Processing |
+| **Backend & Systems** | PHP · Laravel · Node.js · NestJS · Rust · REST APIs · Queues · Async Processing |
 | **Data & Caching** | PostgreSQL · MySQL · MongoDB · Redis · SQLite |
 | **Cloud & Production Ops** | AWS *(Solutions Architect – Associate)* · Cloudflare · Kubernetes (K8s) · Docker · Linux · Nginx · CI/CD |
 | **Security & Reliability** | Auth & 2FA Flows · Race-Condition Audits · CI/Workflow Hardening · Responsible Disclosure (GHSA) · Regression Testing |
