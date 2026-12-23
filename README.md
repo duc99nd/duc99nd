@@ -9,7 +9,7 @@
 
 More than six years of production work as an engineer and team lead: e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, on AWS. Four products of my own are live, and I fix sign-in bugs in open-source auth libraries.
 
-[Website](https://duc99nd.github.io/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
+[Website](https://duc99nd.github.io/) · [LinkedIn](https://www.linkedin.com/in/duc99vn/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
 
 <a href="https://duc99nd.github.io/#top">
   <picture>
