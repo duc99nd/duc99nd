@@ -1,0 +1,83 @@
+name: snake
+
+# Draws the contribution snake and saves the numbers that duc99nd.github.io uses.
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: duc99nd
+          outputs: |
+            dist/snake.svg?color_snake=#f0410f&color_dots=#e8edd6,#c9dc3f,#94a92b,#5d7018,#2b360c
+            dist/snake-dark.svg?color_snake=#f0410f&color_dots=#1c2413,#3d4a1a,#6f8426,#a3bd36,#dcec6a
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Save the contribution days and pull request states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sudo chown -R "$USER" dist
+          gh api graphql -f query='
+            query {
+              user(login: "duc99nd") {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+              search(query: "is:pr author:duc99nd -user:duc99nd", type: ISSUE, first: 50) {
+                nodes { ... on PullRequest { number state repository { nameWithOwner } } }
+              }
+            }' > raw.json
+          jq -c '.data | {
+              total: .user.contributionsCollection.contributionCalendar.totalContributions,
+              days: [.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[] | [.date, .contributionCount]],
+              prs: ([.search.nodes[] | {key: "\(.repository.nameWithOwner)#\(.number)", value: (.state | ascii_downcase)}] | from_entries)
+            }' raw.json > dist/profile.json
+          jq -e '.days | length > 300' dist/profile.json
+
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          url="https://github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" output > /dev/null; then
+            git clone --quiet --depth 1 --branch output "$url" site
+          else
+            git init --quiet --initial-branch=output site
+            git -C site remote add origin "$url"
+          fi
+          cp dist/snake.svg dist/snake-dark.svg dist/profile.json site/
+          cd site
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if git diff --cached --quiet; then
+            echo 'Nothing changed today.'
+          else
+            git commit --quiet --message 'chore: update the contribution snake'
+            git push --quiet origin output
+          fi
