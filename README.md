@@ -1,5 +1,5 @@
 <a href="https://duc99nd.github.io/">
-  <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a snake running around the name">
+  <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a water buffalo walking below the name">
 </a>
 
 ### Senior full-stack engineer. I build web products and keep them running.
@@ -9,10 +9,10 @@ More than six years of production work as an engineer and team lead: e-commerce 
 [Website](https://duc99nd.github.io/) · [LinkedIn](https://www.linkedin.com/in/duc99vn/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
 
 <a href="https://duc99nd.github.io/#top">
-  <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution calendar">
+  <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/buffalo.svg" width="100%" alt="A water buffalo with an egret on its back, grazing on the days with contributions in my GitHub calendar">
 </a>
 
-**This snake eats my last year on GitHub. [On my website you can steer it.](https://duc99nd.github.io/#top)**
+**This buffalo grazes on my last year on GitHub. [On my website you can lead it.](https://duc99nd.github.io/#top)**
 
 ## Live products
 
