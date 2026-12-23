@@ -1,8 +1,5 @@
 <a href="https://duc99nd.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a snake running around the name">
-  </picture>
+  <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a snake running around the name">
 </a>
 
 ### Senior full-stack engineer. I build web products and keep them running.
@@ -12,10 +9,7 @@ More than six years of production work as an engineer and team lead: e-commerce 
 [Website](https://duc99nd.github.io/) · [LinkedIn](https://www.linkedin.com/in/duc99vn/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
 
 <a href="https://duc99nd.github.io/#top">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/duc99nd/duc99nd/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution calendar">
-  </picture>
+  <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution calendar">
 </a>
 
 **This snake eats my last year on GitHub. [On my website you can steer it.](https://duc99nd.github.io/#top)**
