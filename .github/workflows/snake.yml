@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: duc99nd
           outputs: |
-            dist/snake.svg?color_snake=#f0410f&color_dots=#e8edd6,#c9dc3f,#94a92b,#5d7018,#2b360c
-            dist/snake-dark.svg?color_snake=#f0410f&color_dots=#1c2413,#3d4a1a,#6f8426,#a3bd36,#dcec6a
+            dist/snake.svg?color_snake=#26332c&color_dots=#eaefeb,#9be0ac,#55c175,#2f9a53,#1c6e39
+            dist/snake-dark.svg?color_snake=#eef4f0&color_dots=#212c26,#1c5c37,#258049,#38a962,#6fe39a
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
