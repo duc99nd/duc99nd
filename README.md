@@ -1,11 +1,11 @@
 <a href="https://duc99nd.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, written in contribution squares while a snake runs around the name">
+    <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a snake running around the name">
   </picture>
 </a>
 
-### Senior full-stack engineer in Hanoi. I build web products and keep them running.
+### Senior full-stack engineer. I build web products and keep them running.
 
 More than six years of production work as an engineer and team lead: e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, on AWS. Four products of my own are live, and I fix sign-in bugs in open-source auth libraries.
 
