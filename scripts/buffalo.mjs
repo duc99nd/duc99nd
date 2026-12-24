@@ -68,26 +68,45 @@ stops.forEach((s, n) => {
   grass.push(`<g id="g${n}" class="g">${banner ? '' : `<rect x="${x}" y="${top}" width="12" height="12" rx="2.5" fill="${LEVELS[l]}"/>`}<path fill="${BLADES[l]}" d="${d}"/></g>`);
 });
 
-// The buffalo stands on y = 0 and its muzzle is above x = 0.
-const HIDE = '#eef4f0', DARK = '#bccac1', PALE = '#8fa197', HORN = '#dcbc7c', NOSE = '#e0b0a4', EYE = '#18211c';
-const leg = (x, fill, cls = '') => `<g${cls && ` class="${cls}"`} style="transform-origin:${x + 2.4}px -14px"><path fill="${fill}" d="M${x} -15h5.2l-.5 12.4h-4.2z"/><path fill="${PALE}" d="M${x + 0.4} -2.8h4.4l.5 2.8h-5.4z"/></g>`;
-const legs = (a, b) => leg(-46, DARK, a) + leg(-24, DARK, b) + leg(-51, HIDE, b) + leg(-29.5, HIDE, a);
-const buffalo = `<g class="go">
-<ellipse cx="-34" cy="0" rx="25" ry="2.6" fill="#0b100d" opacity=".5"/>
-<path class="tail" d="M-53 -25C-58 -22-57 -16-58.500 -11" fill="none" stroke="${DARK}" stroke-width="1.8" stroke-linecap="round"/>
-<g class="walk">${legs('a', 'b')}</g><g class="still">${legs('', '')}</g>
-<path fill="${HIDE}" d="M-54 -20C-54 -27-48 -30-41 -29.500C-35 -31.500-26 -32-20 -29C-15 -26-14 -19-17 -14C-22 -9.500-44 -9-50 -12C-53 -14-54 -17-54 -20z"/>
-<path fill="${PALE}" opacity=".45" d="M-50 -13C-44 -9.500-24 -9.500-18 -13.500C-24 -7.500-44 -7-50 -13z"/>
-<g class="egret"><path d="M-38.500 -30v-3.500M-36.500 -30v-3.500" stroke="#f3b53f" stroke-width=".9"/><path fill="#fff" d="M-44.500 -33C-41 -39-35.500 -39-33.800 -36.800C-32.500 -39-34.800 -41-33.600 -43.400C-32.600 -45.200-30 -44.800-29.800 -43C-30.500 -41.800-31.600 -42-31.700 -41C-31.400 -39-31 -36-33.500 -34C-36.500 -32-41 -33.200-44.500 -33z"/><path fill="#f3b53f" d="M-30 -43.800l5.400 1.500-5.500.4z"/><circle cx="-31.700" cy="-43.200" r=".55" fill="${EYE}"/></g>
-<g class="head">
-<path fill="#b7985c" d="M-12.500 -27C-13 -33-18 -37-24.500 -36.500C-19.500 -34.500-17 -31-16.500 -26.500z"/>
-<path fill="${HIDE}" d="M-22 -27C-17 -29.300-11 -28.500-7.500 -25L0 -16.500C1.500 -13.500-1 -11.300-4 -11.600L-11 -14C-14 -14-18 -13-21 -14z"/>
-<path fill="${NOSE}" d="M-3.600 -20.200L0 -16.500C1.500 -13.500-1 -11.300-4 -11.600L-6.300 -12.400C-3.500 -14-2.800 -17-3.600 -20.200z"/>
-<circle cx="-.6" cy="-15.200" r=".7" fill="${EYE}"/>
-<path fill="${DARK}" d="M-15 -23.500C-20 -24.500-22.500 -21.500-23 -19C-19 -18.500-15.500 -20-13.800 -22z"/>
-<path fill="${HORN}" d="M-10.500 -26C-12 -31.500-18 -35-27 -32.500C-20.500 -31.800-16.500 -29-15.300 -24.300z"/>
-<circle cx="-8.300" cy="-21.300" r="1.200" fill="${EYE}"/>
-</g></g>`;
+// The buffalo stands on y = 0 and its muzzle is above x = 0. The website draws the same shapes.
+const HIDE = '#2d3431', DARK = '#1c211f', HOOF = '#8a948e', NOSE = '#a9918a', HORN = '#e3c68c', HORN2 = '#b7955a', RIM = '#dfe8e2', EYE = '#18211c';
+const SHAPES = {
+  tail: 'M-53.5 -25C-58 -23.5-58.5 -18-58 -13.5',
+  tuft: 'M-58.6 -14.5C-60.8 -11-60.4 -7.5-58.2 -5.5C-56 -7.5-55.8 -11-57.3 -14.5z',
+  body: 'M-55 -19.5C-55.5 -27-50.5 -30.8-43.5 -30.6C-37.5 -30.4-34 -31.6-28 -31.6C-20.5 -31.6-14 -28-13 -21.5C-12.5 -16-16 -12.5-21.5 -11C-29 -9-42 -9-48.5 -10.2C-53 -11.5-54.8 -14.5-55 -19.5z',
+  belly: 'M-52.5 -14C-45 -11.5-28 -11.5-17 -14.5C-18.5 -12.4-20 -11.5-21.5 -11C-29 -9-42 -9-48.5 -10.2C-50.5 -10.9-51.8 -12.3-52.5 -14z',
+  leg: 'M-4.6 -4C-4.8 2-2.9 4-2.7 11.5h5.4C2.8 5 4.9 2 4.6 -4z',
+  hoof: 'M-2.8 10.6h5.6l.5 2.5q.1 .9-.8 .9h-5q-.9 0-.8-.9z',
+  egret: 'M-49.5 -32.5C-46 -38.5-40.5 -38.5-38.8 -36.3C-37.5 -38.5-39.8 -40.5-38.6 -42.9C-37.6 -44.7-35 -44.3-34.8 -42.5C-35.5 -41.3-36.6 -41.5-36.7 -40.5C-36.4 -38.5-36 -35.5-38.5 -33.5C-41.5 -31.5-46 -32.7-49.5 -32.5z',
+  egretLegs: 'M-43.5 -33.5v3.5M-41.5 -33.5v3.5',
+  beak: 'M-35 -43.3l5 1.5-5.1 .5z',
+  horn2: 'M-9.5 -27.5C-8 -33.5-11 -38.5-17.5 -41.5C-14.5 -37-14 -32-14.5 -27z',
+  head: 'M-22 -27.5C-18.5 -31.5-11.5 -31.8-8 -28C-5.8 -25.5-4 -22-.8 -20.6C2.8 -19 3.4 -14.2 .8 -12C-1.8 -10-6 -10.4-9.5 -11.8C-14 -13-18.5 -13-22 -16z',
+  nose: 'M-2.8 -21.7C-2.2 -21.2-1.5 -20.9-.8 -20.6C2.8 -19 3.4 -14.2 .8 -12C-1.2 -10.5-4 -10.4-6.7 -10.9C-4.2 -13.5-5.2 -18-2.8 -21.7z',
+  mouth: 'M-6.2 -13.5Q-3.8 -12-1 -12.9',
+  ear: 'M-14.8 -24.5C-19 -27.5-24.5 -26.5-27 -22.5C-23.5 -19.5-18 -19.3-14.3 -21.8z',
+  earIn: 'M-16.5 -23.7C-19.5 -25.2-22.8 -24.7-24.6 -22.6C-22 -21.2-18.8 -21.2-16.5 -22.4z',
+  horn: 'M-11.3 -26.8C-11.5 -33.5-17.5 -38.3-28.5 -37.8C-22.5 -35.8-18.5 -31.5-17.6 -26.3Q-14.5 -24.9-11.3 -26.8z',
+  rings: 'M-12.3 -30.3Q-15.3 -30.7-17.9 -28.9M-14 -33.2Q-17 -33-19.2 -31',
+  collar: 'M-23.5 -30.8Q-17.5 -22-20.5 -11.5',
+};
+const shape = (name, fill) => `<path fill="${fill}" d="${SHAPES[name]}"/>`;
+const line = (name, color, width) => `<path fill="none" stroke="${color}" stroke-width="${width}" d="${SHAPES[name]}"/>`;
+// `rim` paints the same body in one light colour with a thick edge, so that the black buffalo stays visible on the dark panel.
+const parts = (rim) => {
+  const hide = rim ? RIM : HIDE, dark = rim ? RIM : DARK, hoof = rim ? RIM : HOOF;
+  const leg = (x, fill, cls) => `<g transform="translate(${x} -14)"><g${cls && ` class="${cls}"`}>${shape('leg', fill)}${shape('hoof', hoof)}</g></g>`;
+  const legs = (a, b) => leg(-42, dark, a) + leg(-20.5, dark, b) + leg(-48.5, hide, b) + leg(-26.5, hide, a);
+  return `<g class="tail">${line('tail', hide, rim ? 4.2 : 2)}${shape('tuft', dark)}</g><g class="walk">${legs('a', 'b')}</g><g class="still">${legs('', '')}</g>${shape('body', hide)}`;
+};
+const buffalo = `<g class="go" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="-34" cy="0" rx="25" ry="2.4" fill="#0b100d" opacity=".5"/>
+<g stroke="${RIM}" stroke-width="2.2">${parts(true)}<g class="head">${['horn2', 'head', 'ear', 'horn'].map((name) => shape(name, RIM)).join('')}</g></g>
+${parts(false)}${shape('belly', DARK)}
+<g class="egret">${line('egretLegs', '#e9a92f', 1)}${shape('egret', '#fff')}${shape('beak', '#e9a92f')}<circle cx="-36.7" cy="-42.7" r=".6" fill="${EYE}"/></g>
+<g class="head">${shape('horn2', HORN2)}${shape('head', HIDE)}${shape('nose', NOSE)}${line('mouth', DARK, 0.8)}<circle cx=".3" cy="-17.3" r=".9" fill="${DARK}"/>
+${shape('ear', DARK)}${shape('earIn', NOSE)}${shape('horn', HORN)}${line('rings', HORN2, 0.8)}
+<circle cx="-9" cy="-22.3" r="2.3" fill="#fff"/><circle cx="-8.6" cy="-22.2" r="1.5" fill="${EYE}"/><circle cx="-8.1" cy="-22.8" r=".5" fill="#fff"/></g></g>`;
 
 const box = banner ? [-16, -48, 900, 198] : [-20, -54, right + 36, 224];
 const end = box[0] + box[2] - 20;
@@ -101,8 +120,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box.join(' ')}" 
 .go{animation:go ${total.toFixed(2)}s linear infinite}
 .head{animation:head ${total.toFixed(2)}s linear infinite;transform-origin:-18px -21px}
 .still{opacity:0;animation:still ${total.toFixed(2)}s step-end infinite}.walk{animation:walk ${total.toFixed(2)}s step-end infinite}
-.a{animation:leg .7s ease-in-out infinite alternate}.b{animation:leg .7s ease-in-out -.7s infinite alternate}
-.tail{animation:tail 1.1s ease-in-out infinite alternate;transform-origin:-53px -25px}
+.a,.b{transform-origin:0 0}.a{animation:leg .7s ease-in-out infinite alternate}.b{animation:leg .7s ease-in-out -.7s infinite alternate}
+.tail{animation:tail 1.1s ease-in-out infinite alternate;transform-origin:-53.5px -25px}
 .egret{animation:bob .7s ease-in-out infinite alternate}
 @keyframes leg{from{transform:rotate(-17deg)}to{transform:rotate(17deg)}}
 @keyframes tail{from{transform:rotate(-8deg)}to{transform:rotate(20deg)}}
