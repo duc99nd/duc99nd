@@ -2,17 +2,45 @@
   <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a water buffalo walking below the name">
 </a>
 
-### Senior full-stack engineer. I build web products and keep them running.
+### Senior Software Engineer · Backend & Full-Stack
 
-More than six years of production work as an engineer and team lead: e-commerce and recruitment platforms with PHP/Laravel, React, Next.js and TypeScript, on AWS. Four products of my own are live, and I fix sign-in bugs in open-source auth libraries.
+I’ve spent over six years building and running web applications. At Zinza, I work with NestJS and Laravel and lead a team of engineers. On a recruitment platform, I tuned SQL queries, reduced API payloads and cached frequently requested data in Redis.
+
+I also build products of my own and contribute fixes to open-source authentication libraries.
 
 [Website](https://duc99nd.github.io/) · [LinkedIn](https://www.linkedin.com/in/duc99vn/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
 
-<a href="https://duc99nd.github.io/#top">
-  <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/buffalo.svg" width="100%" alt="A water buffalo with an egret on its back, grazing on the days with contributions in my GitHub calendar">
-</a>
+## Technical skills
 
-**This buffalo grazes on my last year on GitHub. [On my website you can lead it.](https://duc99nd.github.io/#top)**
+| | |
+| --- | --- |
+| **Backend** | Node.js, NestJS, TypeScript, PHP, Laravel, Rust, REST APIs, GraphQL, WebSockets, queues, webhooks |
+| **Data** | PostgreSQL, MySQL, Redis, MongoDB, SQLite, pgvector |
+| **Cloud** | AWS (EC2, S3, SQS), Terraform, Docker, Kubernetes, Linux, Nginx, GitLab CI/CD, GitHub Actions, Cloudflare |
+| **Frontend** | TypeScript, React, Next.js, Vue, Nuxt, Tailwind CSS, React Native, Expo |
+| **AI** | LangGraph, retrieval, MCP, agent skills, Transformers.js, WebGPU |
+| **Quality** | Playwright, Vitest, code review, production monitoring |
+
+## DomainPilot AI
+
+<a href="https://duc99nd.github.io/#domainpilot-ai"><img src="https://duc99nd.github.io/assets/domainpilot-ai.webp" width="46%" align="right" alt="DomainPilot AI comparing two headphones in the store demo"></a>
+
+I built a NestJS API for two bilingual demos, appointment booking and online store support. Each has its own tools and knowledge base.
+
+- The model can read and prepare. Only the user's click changes anything.
+- PostgreSQL transactions reserve the budget for each model call, even when requests arrive together.
+- 728 unit, 216 integration and 46 browser tests. It runs without an API key.
+
+[Watch the demo](https://duc99nd.github.io/#domainpilot-ai) · [Read the code](https://github.com/duc99nd/domainpilot-ai)
+
+<sub>LangGraph, NestJS, Next.js, PostgreSQL with pgvector, Prisma, Playwright, Docker</sub>
+
+<br clear="both">
+
+## Backend and authentication
+
+- [Better Auth Audit Trail](https://github.com/duc99nd/better-auth-audit-trail) records authentication events, redacts sensitive fields and restricts log queries, verification and exports by role.
+- [Nguồn Việc Xanh architecture](https://github.com/duc99nd/nguonviecxanh-case-study) shows how the recruitment platform uses NestJS, PostgreSQL indexes, Redis caching and WebSocket notifications.
 
 ## Live products
 
@@ -47,25 +75,9 @@ More than six years of production work as an engineer and team lead: e-commerce 
   </tr>
 </table>
 
-## DomainPilot AI: an assistant that asks before it acts
-
-<a href="https://duc99nd.github.io/#domainpilot-ai"><img src="https://duc99nd.github.io/assets/domainpilot-ai.webp" width="46%" align="right" alt="DomainPilot AI comparing two headphones in the store demo"></a>
-
-A bilingual AI assistant whose source code is open. One agent pipeline serves two separate demos: booking doctors and supporting an online store.
-
-- The model can read and prepare. Only the user's click changes anything.
-- Policy answers cite the document they come from.
-- 728 unit, 216 integration and 46 browser tests. It runs without an API key.
-
-[Watch 55 seconds](https://duc99nd.github.io/#domainpilot-ai) · [Read the code](https://github.com/duc99nd/domainpilot-ai)
-
-<sub>LangGraph, NestJS, Next.js, PostgreSQL with pgvector, Prisma, Playwright, Docker</sub>
-
-<br clear="both">
-
 ## Open source
 
-**Fixes for other projects.** Open pull requests, each with new tests:
+**Fixes for other projects.** I submitted these changes with regression tests.
 
 | Project | What was wrong |
 | --- | --- |
@@ -82,7 +94,6 @@ A bilingual AI assistant whose source code is open. One agent pipeline serves tw
 | --- | --- |
 | [skillguard](https://github.com/duc99nd/skillguard) (Rust) | Scans AI agent skills and MCP configs for hidden instructions, leaked secrets and unsafe commands. Offline, with SARIF output and a GitHub Action |
 | [mcp-ward](https://github.com/duc99nd/mcp-ward) (Rust) | A runtime firewall for local MCP servers that pins their tool definitions |
-| [better-auth-audit-trail](https://github.com/duc99nd/better-auth-audit-trail) (TypeScript) | A tamper-evident audit log for Better Auth |
 | [shadcn-better-admin](https://github.com/duc99nd/shadcn-better-admin) (TypeScript) | A Next.js admin starter with passkeys, two-factor sign-in, roles and audit logs |
 | [kitlocal-explore-data](https://github.com/duc99nd/kitlocal-explore-data) | The open dataset behind [KitLocal Explore](https://kitlocal.dev/explore), synced every day. Pull requests are welcome |
 | Grow English [web](https://github.com/duc99nd/grow-english-web) and [mobile](https://github.com/duc99nd/grow-english-mobile) | English learning demos for Vietnamese speakers, with a [case study](https://github.com/duc99nd/english-learning-case-study) |
@@ -95,16 +106,11 @@ I use Claude Code, Codex and Cursor every day, and I stay responsible for the re
 2. **Build and test.** They make the change, write the tests and run them until everything passes.
 3. **Review.** I read the diff and the results against the criteria before anything is committed.
 
-## Stack
+<a href="https://duc99nd.github.io/#top">
+  <img src="https://raw.githubusercontent.com/duc99nd/duc99nd/output/buffalo.svg" width="100%" alt="A water buffalo with an egret on its back, grazing on the days with contributions in my GitHub calendar">
+</a>
 
-| | |
-| --- | --- |
-| **Backend** | PHP, Laravel, CodeIgniter, Node.js, NestJS, Rust, REST, queues, webhooks |
-| **Frontend** | TypeScript, React, Next.js, Vue, Nuxt, Tailwind CSS, React Native, Expo |
-| **Data** | PostgreSQL, MySQL, Redis, MongoDB, SQLite, pgvector |
-| **Cloud** | AWS (EC2, S3, SQS), Docker, Kubernetes, Linux, Nginx, GitLab CI/CD, GitHub Actions, Cloudflare |
-| **AI** | LangGraph, retrieval, MCP, agent skills, Transformers.js, WebGPU |
-| **Quality** | Playwright, Vitest, code review, production monitoring |
+**This buffalo grazes on my last year on GitHub. [On my website you can lead it.](https://duc99nd.github.io/#top)**
 
 ## Contact
 
