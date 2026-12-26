@@ -4,7 +4,7 @@
 
 ### Senior Software Engineer · Backend & Full-Stack
 
-I’ve spent over six years building and running web applications. At Zinza, I work with NestJS and Laravel and lead a team of engineers. On a recruitment platform, I tuned SQL queries, reduced API payloads and cached frequently requested data in Redis.
+I’ve spent over six years building and running web applications. I lead an engineering team and build backend services with NestJS and Laravel. On a recruitment platform, I tuned SQL queries, reduced API payloads and cached frequently requested data in Redis.
 
 I also build products of my own and contribute fixes to open-source authentication libraries.
 
