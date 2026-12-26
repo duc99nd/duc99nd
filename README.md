@@ -2,24 +2,17 @@
   <img src="./assets/banner.svg" width="100%" alt="Trinh Van Duc, with a water buffalo walking below the name">
 </a>
 
-### Senior Software Engineer · Backend & Full-Stack
+### What I’m exploring
 
-I’ve spent over six years building and running web applications. I lead an engineering team and build backend services with NestJS and Laravel. On a recruitment platform, I tuned SQL queries, reduced API payloads and cached frequently requested data in Redis.
+I like building small experiments around questions that come up in real software.
 
-I also build products of my own and contribute fixes to open-source authentication libraries.
+- How do you keep concurrent AI requests from spending the same budget twice? [DomainPilot AI](https://github.com/duc99nd/domainpilot-ai)
+- What happens when an MCP server changes a tool definition after you’ve approved it? [mcp-ward](https://github.com/duc99nd/mcp-ward)
+- How can you tell which entry in an authentication log was edited? [better-auth-audit-trail](https://github.com/duc99nd/better-auth-audit-trail)
+
+I also build [browser tools](https://kitlocal.dev) that process files locally and contribute fixes to open-source authentication libraries.
 
 [Website](https://duc99nd.github.io/) · [LinkedIn](https://www.linkedin.com/in/duc99vn/) · [contact@kitlocal.dev](mailto:contact@kitlocal.dev) · [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/12301ae8-1491-4b45-b3ad-bfdedc1cbca1/public_url)
-
-## Technical skills
-
-| | |
-| --- | --- |
-| **Backend** | Node.js, NestJS, TypeScript, PHP, Laravel, Rust, REST APIs, GraphQL, WebSockets, queues, webhooks |
-| **Data** | PostgreSQL, MySQL, Redis, MongoDB, SQLite, pgvector |
-| **Cloud** | AWS (EC2, S3, SQS), Terraform, Docker, Kubernetes, Linux, Nginx, GitLab CI/CD, GitHub Actions, Cloudflare |
-| **Frontend** | TypeScript, React, Next.js, Vue, Nuxt, Tailwind CSS, React Native, Expo |
-| **AI** | LangGraph, retrieval, MCP, agent skills, Transformers.js, WebGPU |
-| **Quality** | Playwright, Vitest, code review, production monitoring |
 
 ## DomainPilot AI
 
@@ -97,6 +90,17 @@ I built a NestJS API for two bilingual demos, appointment booking and online sto
 | [shadcn-better-admin](https://github.com/duc99nd/shadcn-better-admin) (TypeScript) | A Next.js admin starter with passkeys, two-factor sign-in, roles and audit logs |
 | [kitlocal-explore-data](https://github.com/duc99nd/kitlocal-explore-data) | The open dataset behind [KitLocal Explore](https://kitlocal.dev/explore), synced every day. Pull requests are welcome |
 | Grow English [web](https://github.com/duc99nd/grow-english-web) and [mobile](https://github.com/duc99nd/grow-english-mobile) | English learning demos for Vietnamese speakers, with a [case study](https://github.com/duc99nd/english-learning-case-study) |
+
+## Tools I use
+
+| | |
+| --- | --- |
+| **Backend** | Node.js, NestJS, TypeScript, PHP, Laravel, Rust, REST APIs, GraphQL, WebSockets, queues, webhooks |
+| **Data** | PostgreSQL, MySQL, Redis, MongoDB, SQLite, pgvector |
+| **Cloud** | AWS (EC2, S3, SQS), Terraform, Docker, Kubernetes, Linux, Nginx, GitLab CI/CD, GitHub Actions, Cloudflare |
+| **Frontend** | TypeScript, React, Next.js, Vue, Nuxt, Tailwind CSS, React Native, Expo |
+| **AI** | LangGraph, retrieval, MCP, agent skills, Transformers.js, WebGPU |
+| **Quality** | Playwright, Vitest, code review, production monitoring |
 
 ## How I work with AI agents
 
