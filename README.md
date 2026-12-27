@@ -120,4 +120,4 @@ I use Claude Code, Codex and Cursor every day, and I stay responsible for the re
 
 About a role, a project or a bug: **[contact@kitlocal.dev](mailto:contact@kitlocal.dev)**
 
-My products are free to use. If they help you, you can sponsor them [on GitHub](https://github.com/sponsors/duc99nd), [by VietQR](https://kitlocal.dev/sponsor) or [as a company](https://kitlocal.dev/advertise).
+If you find my work useful, you can donate via [GitHub Sponsors](https://github.com/sponsors/duc99nd) or [VietQR](https://kitlocal.dev/sponsor).
